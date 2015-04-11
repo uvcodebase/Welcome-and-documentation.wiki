@@ -8,4 +8,4 @@ Next meeting: Wednesday April 1st 6-8pm Murray Room Hanover!
 
 ----
 # Meeting Agendas
-*  [2015-04-01](https://github.com/uvcodebase/docs/wiki/2015-04-01-Agenda)
+*  [2015-04-01](https://github.com/uvcodebase/docs/wiki/2015-04-01-Agenda) - Contains initial project brainstorming ideas
