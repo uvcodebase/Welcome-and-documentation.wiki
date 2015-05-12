@@ -7,4 +7,5 @@ Next meeting: Wednesday May 13th 6-8pm Hanover Rotary Room!
 
 ----
 # Meeting Agendas
-*  [2015-04-01](https://github.com/uvcodebase/docs/wiki/2015-04-01-Agenda) - Contains initial project brainstorming ideas
+* [2014-05-13](2015-05-13-Agenda)
+* [2015-04-01](https://github.com/uvcodebase/docs/wiki/2015-04-01-Agenda) - Contains initial project brainstorming ideas
