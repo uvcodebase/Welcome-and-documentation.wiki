@@ -1,9 +1,10 @@
 # Welcome to the docs wiki!
 
 This should be a scratchpad for ideas, collaborations, etc.
+See the [Getting Started Email](Startup-Email) for some more information
 
-Next meeting: Wednesday June 10th 6-8pm Hanover Mayer Room!
-* Meteor Templates and Some fun coding
+Next meeting: Wednesday July 15th 6-8pm Hanover Murray Room!
+* Mongo Databses and Some fun coding
 
 ----
 # Meeting Agendas
