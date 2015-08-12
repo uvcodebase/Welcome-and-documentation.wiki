@@ -3,8 +3,8 @@
 This should be a scratchpad for ideas, collaborations, etc.
 See the [Getting Started Email](Startup-Email) for some more information
 
-Next meeting: Wednesday July 15th 6-8pm Hanover Murray Room!
-* Mongo Databses and Some fun coding
+Next meeting: Wednesday August 12th 6-8pm Hanover Murray Room!
+* Mobile app demo
 
 ----
 # Meeting Agendas
