@@ -10,9 +10,13 @@ To practice your the git flow workflow, feel free to use the [practice repositor
 The following examples use the commandline (on linux), and the practice repository.
 
 ## Getting an Existing Repository
-Go to an appropriate directory on your machine. For example `/home/user/Projects/`, from here on in we will refer to this directory as <project-dir>.
+Go to an appropriate directory on your machine. For example `/home/user/Projects/`, from here on in we will refer to this directory as <project-dir>. If you have ssh-keys setup on github and your local machine, you can use the following to clone the repository (without using any passwords)!
 
     git clone git@github.com:uvcodebase/PracticeRepository.git
+
+If you do not have ssh-keys setup, then you can use this, but you may have to periodically enter your github username and password:
+    
+    git clone https://github.com/uvcodebase/PracticeRepository.git
 
 This will create a `PracticeRepository` directory in <project-dir>. Now initialize using git flow:
 
