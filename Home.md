@@ -1,9 +1,10 @@
 # Welcome to the docs wiki!
 
 This should be a scratchpad for ideas, collaborations, etc.
-See the [Getting Started Email](Startup-Email) for some more information
+See the [Getting Started Email](Startup-Email) for some more information for working on meteor projects, 
+and the [Suggested Projects](Suggested-Projects) page for some ideas. 
 
-Next meeting: Wednesday August 12th 6-8pm Hanover Murray Room!
+Next meeting: Tuesday September 15th 6-8pm Hanover Mayer Room!
 * Mobile app demo
 
 ----
