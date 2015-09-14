@@ -9,6 +9,7 @@ Next meeting: Tuesday September 15th 6-8pm Hanover Mayer Room!
 
 ----
 # Meeting Agendas
+* [2015-09-15](2015-09-15-Agenda)
 * [2015-08-12](2015-08-12-Agenda)
 * [2015-07-15](2015-07-15-Agenda)
 * [2015-06-10](2015-06-10-Agenda)
